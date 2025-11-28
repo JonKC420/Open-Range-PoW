@@ -5906,6 +5906,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "pallet-pot"
+version = "0.1.0"
+dependencies = [
+ "frame-support",
+ "frame-system",
+ "pallet-balances",
+ "parity-scale-codec",
+ "scale-info",
+ "sp-runtime",
+]
+
+[[package]]
 name = "pallet-session"
 version = "40.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -9471,6 +9483,7 @@ dependencies = [
  "pallet-aura",
  "pallet-balances",
  "pallet-grandpa",
+ "pallet-pot",
  "pallet-sudo",
  "pallet-template",
  "pallet-timestamp",

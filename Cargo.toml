@@ -42,6 +42,10 @@ sp-block-builder = { version = "36.0.0", default-features = false }
 sp-blockchain = { version = "39.0.0", default-features = false }
 sp-consensus-aura = { version = "0.42.0", default-features = false }
 sp-core = { version = "36.1.0", default-features = false }
+
+parity-scale-codec = { version = "3", default-features = false, features = ["derive"] }
+scale-info         = { version = "2.11.6", default-features = false, features = ["derive"] }
+
 sp-genesis-builder = { version = "0.17.0", default-features = false }
 sp-inherents = { version = "36.0.0", default-features = false }
 sp-io = { version = "40.0.1", default-features = false }
@@ -63,7 +67,6 @@ pallet-grandpa = { version = "40.0.0", default-features = false }
 pallet-sudo = { version = "40.0.0", default-features = false }
 pallet-timestamp = { version = "39.0.0", default-features = false }
 pallet-transaction-payment-rpc-runtime-api = { version = "40.0.0", default-features = false }
-scale-info = { version = "2.11.6", default-features = false }
 serde_json = { version = "1.0.132", default-features = false }
 sp-consensus-grandpa = { version = "23.1.0", default-features = false }
 sp-offchain = { version = "36.0.0", default-features = false }
@@ -72,6 +75,7 @@ sp-storage = { version = "22.0.0", default-features = false }
 sp-transaction-pool = { version = "36.0.0", default-features = false }
 sp-version = { version = "39.0.0", default-features = false }
 substrate-wasm-builder = { version = "26.0.1", default-features = false }
+
 
 [profile.release]
 opt-level = 3
